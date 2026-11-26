@@ -1,4 +1,4 @@
-
+vehicle_no = input("enter vehicle number:")
 vehicle = input("Enter vehicle type: ")
 hours = int(input("Enter parking hours: "))
 
@@ -13,6 +13,7 @@ else:
 
 fee = rate * hours
 
+print("vehicle number:",vehicle_no)
 print("Vehicle Type:", vehicle)
 print("Parking Duration:", hours, "hours")
 print("Total Parking Fee: Rs.", fee)
